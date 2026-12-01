@@ -1,0 +1,10 @@
+debug/main.o
+debug/Document.o
+debug/DocumentEditing.o
+debug/FileManager.o
+debug/MainWindow.o
+debug/ReplaceAlgorithms.o
+debug/SearchAlgorithms.o
+debug/TextEditorController.o
+debug/moc_MainWindow.o
+debug/moc_TextEditorController.o

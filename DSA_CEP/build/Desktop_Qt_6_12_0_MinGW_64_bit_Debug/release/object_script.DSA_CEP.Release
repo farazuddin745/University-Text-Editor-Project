@@ -1,0 +1,10 @@
+release/main.o
+release/Document.o
+release/DocumentEditing.o
+release/FileManager.o
+release/MainWindow.o
+release/ReplaceAlgorithms.o
+release/SearchAlgorithms.o
+release/TextEditorController.o
+release/moc_MainWindow.o
+release/moc_TextEditorController.o
